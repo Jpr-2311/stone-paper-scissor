@@ -1,0 +1,13 @@
+const todoList = ['make dinner','wash dishes'];
+
+for(let i=0l)
+
+function addTodo(){
+  const inputElement = document.querySelector('.js-name-input');
+  const name = inputElement.value;
+  todoList.push(name);
+  console.log(todoList);
+
+  inputElement.value = '';
+   
+}

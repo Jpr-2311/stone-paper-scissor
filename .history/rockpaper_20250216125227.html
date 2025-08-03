@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RockPaperScissor</title>
+</head>
+<body>
+  <p>Rock Paper Scissor</p>
+  <button onclick="
+          const randomNumber=Math.random();
+          let computerMove='';
+
+          if(randomNumber>=0 && randomNumber<1/3){
+            computerMove='rock';
+          } 
+
+          else if(randomNumber>= 1/3 && randomNumber < 2/3){
+            computerMove='paper';
+          }
+
+          else if (randomNumber>=2/3 && randomNumber<1){
+            computerMove='Scissor';
+          }
+          console.log(computerMove);
+          
+          let result='';
+
+          if(computerMove==='rock'){
+            result='Tie'; 
+          }
+          else if(computerMove === 'paper'){
+            result='you loose';
+          }
+          else if(computerMove==='Scissor'){
+            result='you win';
+          }
+
+          alert (`you picked Rock. computer picked ${computerMove}. you ${result}`);
+  ">Rock</button>
+  <button
+            onclick="
+                      const randomNumber=Math.random();
+                      let computerMove='';
+                      if (randomNumber>=0&&randomNumber<1/3){
+                        computerMove='rock';
+
+                      }
+                      else if(randomNumber>=1/3&&randomNumber<2/3){
+                        computerMove='paper'; 
+                      }
+                      else if(randomNumber>2/3&&randomNumber<1){
+                        computerMove='Scissor';
+                      }
+                      console.log(computerMove);
+                      let result='';
+                      if(computerMove==='rock'){
+                        result='you win';
+                      }
+                      else if(computerMove === 'paper'){
+                        result='Tie';
+                      }
+                      else if(computerMove==='Scissor'){
+                        result='loose';
+                      }
+
+                      alert (`you picked paper. computer picked ${computerMove}. you ${result}`);
+                                  
+ " >Paper</button>
+
+<button
+                onclick="
+                const randomNumber=Math.random();
+                let computerMove='';
+
+                if(randomNumber>=0 && randomNumber<1/3){
+                  computerMove='rock';
+                } 
+
+                else if(randomNumber>= 1/3 && randomNumber < 2/3){
+                  computerMove='paper';
+                }
+
+                else if (randomNumber>=2/3 && randomNumber<1){
+                  computerMove='Scissor';
+                }
+                console.log(computerMove);
+
+                let result='';
+
+                if(computerMove==='rock'){
+                  result='Lose'; 
+                }
+                else if(computerMove === 'paper'){
+                  result='you Win';
+                }
+                else if(computerMove==='Scissor'){
+                  result='you Tie';
+                }
+
+                alert (`you picked Scissor. computer picked ${computerMove}. you ${result}`);
+                
+
+
+">Scissor</button>
+<scrtipr
+</body>
+</html>

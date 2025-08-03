@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Project</title>
+</head>
+<body>
+  <p>YouTube Subscribe Button</p>
+  <button onclick="
+       subscribe();  
+        "class='js-subscribe-button'>Subscribe</button>
+
+  <p> Amazon Shipping Calculator</p>
+  <input placeholder="Cost of order" class="js-cost-input">
+  <button onclick="
+     calculateTotal();
+  ">Calculate</button>
+
+
+<script>
+
+  function calculateTotal(){
+    const inputElement = document.querySelector('.js-cost-input');
+   const cost = inputElement.value
+
+  }
+
+    function subscribe(){
+      const buttonElemnt=document.querySelector('.js-subscribe-button'); 
+
+         if(buttonElemnt.innerText === 'Subscribe'){
+                 buttonElemnt.innerHTML='Subscribed';
+
+         }
+         else {
+                   buttonElemnt.innerHTML = 'Subscribe';
+         }
+
+    }
+
+</script>
+</body>
+</html>
